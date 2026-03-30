@@ -14,6 +14,10 @@ A backend system simulating hotel search and booking functionality, built with F
 - MySQL
 - SQLAlchemy
 
+## API Preview
+
+![API Docs](screenshot.png)
+
 ## How to Run
 
 1. Clone the repo:
@@ -39,6 +43,7 @@ CREATE DATABASE hotel_db;
 
 
 5. Update database connection in `database.py`
+
 
 6. Run server:
 
